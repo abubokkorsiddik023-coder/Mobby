@@ -1,0 +1,18 @@
+{
+  "name": "mobby-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobby - Buy Now Pay Later demo app for Kuwait",
+  "scripts": {
+    "sync": "npx cap sync android",
+    "apk": "npx cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/cli": "8.7.1",
+    "@capacitor/core": "^9.2.0",
+    "@fontsource/hanken-grotesk": "^5.3.1",
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/tajawal": "^5.3.1"
+  }
+}

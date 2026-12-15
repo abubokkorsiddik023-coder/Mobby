@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mobby</string>
+    <string name="title_activity_main">Mobby</string>
+    <string name="package_name">com.mobby.app</string>
+    <string name="custom_url_scheme">com.mobby.app</string>
+</resources>
